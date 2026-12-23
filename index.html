@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lane clash</title>
+<meta name="claude:search" content="A small one-lane MOBA game for phone and computer. The player controls Wren, a blue spear hero, against a computer hero called Morrow, with minion waves, towers, levels and four abilities. Bright top-down meadow map with a sand lane and a river. Similar to a mini League of Legends or Mobile Legends.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Battlefield"></canvas>
+
+<div id="top">
+  <canvas id="map" width="300" height="130" aria-label="Minimap"></canvas>
+  <div id="score"><b id="blue">0</b><span id="clock">0:00</span><b id="red">0</b></div>
+  <button id="pause">Pause</button>
+</div>
+<p id="note" role="status"></p>
+
+<div id="hud">
+  <div id="bars">
+    <strong id="lvl">1</strong>
+    <div class="bar hp"><i id="hp"></i><span id="hpt"></span></div>
+    <div class="bar xp"><i id="xp"></i></div>
+  </div>
+  <div id="keys"></div>
+</div>
+
+<div id="menu">
+  <h1 id="title">Lane clash</h1>
+  <p id="msg">Break both red towers, then destroy the red core. Stay behind your minions when you attack a tower.</p>
+  <button id="play">Play</button>
+  <p class="how mouse">Click or hold to move. Click an enemy to attack. Aim with the mouse and press Q, W, E or R. Press B to return to base.</p>
+  <p class="how touch">Drag on the left side to move. Hold Attack to fight. Abilities aim at the nearest enemy.</p>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
