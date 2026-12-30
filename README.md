@@ -20,3 +20,4 @@ An abstract match engine with no graphics, used to test rules before the design 
 - `cd engine && node lab.mjs 12`: win rates between computer strategies
 - `cd engine && node tune.mjs 45`: search for better rule numbers
 - `cd engine && node evolve.mjs 35`: improve player logic programs for different block limits
+- `cd engine && node evolution.mjs 40 commit`: test of modular evolution over 72 decisions (`free`, `commit`, `commit+upkeep`)
