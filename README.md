@@ -11,3 +11,12 @@ Open `index.html` in a browser. As an alternative, run `python3 -m http.server` 
 - `index.html`: page and menus
 - `style.css`: interface style
 - `game.js`: tuning values (top of the file), rules, computer hero, drawing and input
+
+## Engine experiment (`engine/`)
+
+An abstract match engine with no graphics, used to test rules before the design is final. It needs only Node.js.
+
+- `node --test engine/*.test.mjs`: tests
+- `cd engine && node lab.mjs 12`: win rates between computer strategies
+- `cd engine && node tune.mjs 45`: search for better rule numbers
+- `cd engine && node evolve.mjs 35`: improve player logic programs for different block limits
